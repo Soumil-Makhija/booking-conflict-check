@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "booking-conflict-check"
+version = "0.1.0"
+description = "Offline CSV reservation overlap checks by resource"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+booking-conflict-check = "booking_conflict_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
