@@ -17,7 +17,7 @@ class CLITests(unittest.TestCase):
         self.path = self.root / "bookings with spaces.csv"
 
     def write(self, text):
-        self.path.write_text(text, encoding="utf-8")
+        self.path.write_text(text, encoding="utf-8", newline="")
         return self.path
 
     def run_cli(self, *args):

@@ -25,7 +25,7 @@ def main(argv=None) -> int:
     parser.add_argument("path", metavar="PATH", help="UTF-8 CSV with id,resource,start,end headers")
     parser.add_argument("--json", action="store_true", dest="json_output", help="emit one JSON report")
     parser.add_argument("--max-conflicts", type=_limit, default=100, metavar="N",
-                        help="display at most N pairs (1–1000; default 100), retaining the exact total")
+                        help="display at most N pairs (1 to 1000; default 100), retaining the exact total")
     args = parser.parse_args(argv)
     try:
         report = check_file(Path(args.path), args.max_conflicts)
